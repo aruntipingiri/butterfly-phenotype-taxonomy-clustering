@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Large artifacts for Zenodo, not GitHub
+images/
+data/*with_embeddings*.parquet
+data/embedding_checkpoints*/
+data/*regenerated*.parquet
+
+# Temporary files
+tmp/
+scratch/

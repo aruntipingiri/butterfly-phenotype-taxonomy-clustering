@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Butterfly Phenotype–Taxonomy Clustering Benchmark"
+message: "If you use this repository, please cite the associated paper and software release."
+type: software
+authors:
+  - family-names: Tipingiri
+    given-names: Arun
+  - family-names: Lürig
+    given-names: Moritz D.
+  - family-names: Porto
+    given-names: Arthur
+repository-code: "https://github.com/YOUR_GITHUB_USERNAME/butterfly-phenotype-taxonomy-clustering"
+abstract: "Reproducible benchmark and notebooks for taxonomy-free visual clustering of DINOv3 embeddings from Nymphalid butterfly specimen images."
+keywords:
+  - computer vision
+  - biodiversity informatics
+  - self-supervised learning
+  - DINOv3
+  - butterflies
+  - clustering
+license: "MIT"
