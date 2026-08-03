@@ -9,7 +9,7 @@ authors:
     given-names: Moritz D.
   - family-names: Porto
     given-names: Arthur
-repository-code: "https://github.com/YOUR_GITHUB_USERNAME/butterfly-phenotype-taxonomy-clustering"
+repository-code: "https://github.com/aruntipingiri/butterfly-phenotype-taxonomy-clustering"
 abstract: "Reproducible benchmark and notebooks for taxonomy-free visual clustering of DINOv3 embeddings from Nymphalid butterfly specimen images."
 keywords:
   - computer vision
