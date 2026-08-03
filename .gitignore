@@ -17,3 +17,13 @@ data/*regenerated*.parquet
 # Temporary files
 tmp/
 scratch/
+
+# Old/duplicate diagnostic figures
+outputs/figures/best_ari_by_genus.png
+outputs/figures/fig_best_ari_by_genus.pdf
+outputs/figures/fig_thumbnail_tsne_junonia.png
+outputs/figures/figures.png
+outputs/figures/figures_khat_vs_S.pdf
+outputs/figures/figures_khat_vs_S.png
+outputs/leaderboard_*.csv
+outputs/metrics/
